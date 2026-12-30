@@ -26,6 +26,8 @@ A native Android & Android TV music player with liquid glass, artwork-driven col
   &nbsp;
   <a href="https://github.com/smithcooks/VibeArc/releases/download/v2.0.1/VibeArc-TV-v2.0.1-arm64.apk"><img src="https://img.shields.io/badge/Download-Android%20TV%20APK-E50914?style=for-the-badge&logo=androidtv&logoColor=white" alt="Download Android TV APK"></a>
   &nbsp;
+  <a href="https://github.com/smithcooks/VibeArcPC/releases"><img src="https://img.shields.io/badge/Download-PC%20App%20%7C%20Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-3548D5?style=for-the-badge&logo=github&logoColor=white" alt="Download VibeArc for PC"></a>
+  &nbsp;
   <a href="https://smithcooks.github.io/VibeArc/"><img src="https://img.shields.io/badge/Website-Explore%20VibeArc-242424?style=for-the-badge&logo=githubpages&logoColor=A7D8C7" alt="Visit the VibeArc website"></a>
   &nbsp;
   <a href="https://github.com/smithcooks/VibeArc/issues"><img src="https://img.shields.io/badge/Feedback-Report%20an%20issue-242424?style=for-the-badge&logo=github&logoColor=F4BACB" alt="Report an issue"></a>
@@ -243,3 +245,4 @@ VibeArc’s UI and this README’s layout are inspired by [LastWave](https://git
 <div align="center">
   <p><b>VibeArc</b> is built with ❤️ by <a href="https://github.com/smithcooks">Smith</a>.</p>
 </div>
+
